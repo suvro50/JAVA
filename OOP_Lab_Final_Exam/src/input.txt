@@ -1,0 +1,2 @@
+suvro,opakka,50,1000.0,1
+Adi,real,50,100,2

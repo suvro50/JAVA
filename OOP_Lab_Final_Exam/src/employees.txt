@@ -1,0 +1,1 @@
+Name: John Doe ID: 123 Salary: 5000.0 Type: Manager
